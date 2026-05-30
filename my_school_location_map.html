@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6c3c54daf7cdcbf6c5bd4cd77dbd6259 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6c3c54daf7cdcbf6c5bd4cd77dbd6259" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6c3c54daf7cdcbf6c5bd4cd77dbd6259 = L.map(
+                "map_6c3c54daf7cdcbf6c5bd4cd77dbd6259",
+                {
+                    center: [20.04503, 99.89435],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 18,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9eca32c41b4afcf41daad77396e034ab = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9eca32c41b4afcf41daad77396e034ab.addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+        
+    
+            var tile_layer_c9cd1153851f39302be24a89eb55cedb = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c9cd1153851f39302be24a89eb55cedb.addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+        
+    
+            var tile_layer_b516488bd7ff8edde2b3e841aca7a261 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b516488bd7ff8edde2b3e841aca7a261.addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+        
+    
+            var tile_layer_6315f6016ab1b9c97421b810c9707f43 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6315f6016ab1b9c97421b810c9707f43.addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+        
+    
+            var marker_fee8c31a5d5b07fae1b1dd3bc9597779 = L.marker(
+                [20.04503, 99.89435],
+                {
+}
+            ).addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+        
+    
+            var icon_0c048505220d663f6f615eb85b27a664 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_47a0703aa03e1c22ad443722c6392a5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b917b032752c3f5e327b5140e8fbbbd6 = $(`<div id="html_b917b032752c3f5e327b5140e8fbbbd6" style="width: 100.0%; height: 100.0%;">มหาวิทยาลัยแม่ฟ้าหลวง</div>`)[0];
+                popup_47a0703aa03e1c22ad443722c6392a5a.setContent(html_b917b032752c3f5e327b5140e8fbbbd6);
+            
+        
+
+        marker_fee8c31a5d5b07fae1b1dd3bc9597779.bindPopup(popup_47a0703aa03e1c22ad443722c6392a5a)
+        ;
+
+        
+    
+    
+            marker_fee8c31a5d5b07fae1b1dd3bc9597779.bindTooltip(
+                `<div>
+                     คลิกเลย
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fee8c31a5d5b07fae1b1dd3bc9597779.setIcon(icon_0c048505220d663f6f615eb85b27a664);
+            
+    
+            var layer_control_30894b9f221bd5248efa88f4c454aa78_layers = {
+                base_layers : {
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e16\u0e19\u0e19\u0e1b\u0e01\u0e15\u0e34" : tile_layer_9eca32c41b4afcf41daad77396e034ab,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e02\u0e32\u0e27" : tile_layer_c9cd1153851f39302be24a89eb55cedb,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e14\u0e33" : tile_layer_b516488bd7ff8edde2b3e841aca7a261,
+                    "\u0e20\u0e32\u0e1e\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21 (Esri)" : tile_layer_6315f6016ab1b9c97421b810c9707f43,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_30894b9f221bd5248efa88f4c454aa78 = L.control.layers(
+                layer_control_30894b9f221bd5248efa88f4c454aa78_layers.base_layers,
+                layer_control_30894b9f221bd5248efa88f4c454aa78_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_6c3c54daf7cdcbf6c5bd4cd77dbd6259);
+
+        
+</script>
+</html>
